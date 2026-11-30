@@ -26,3 +26,4 @@ drift/
 
 # generated after install by autorecorder/scripts/write-versions.mjs
 my-copilot-app/VERSIONS.md
+out/
